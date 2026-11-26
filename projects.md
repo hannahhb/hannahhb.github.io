@@ -1,6 +1,7 @@
 ---
 layout: landing
 title: "Projects"
+description: "Projects and publications by Hannah Bansal: robustness prediction from reasoning probes (AIMO Interp @ NeurIPS 2026), neurosymbolic robustness (ALTA 2025 Best Paper), CURE-Bench, and follow-up questions for weak-to-strong monitoring."
 permalink: /projects/
 long: true
 ---

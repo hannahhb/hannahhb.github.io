@@ -5,6 +5,7 @@ sitemap: false
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <title>Moved to Projects</title>
+<meta name="robots" content="noindex">
 <link rel="canonical" href="{{ '/projects/' | relative_url }}">
 <meta http-equiv="refresh" content="0; url={{ '/projects/' | relative_url }}">
 <script>location.replace('{{ '/projects/' | relative_url }}' + location.hash);</script>

@@ -1,11 +1,19 @@
 title: "Hannah Bansal"
-description: "AI Researcher | Neurosymbolic Reasoning | Biomedical NLP"
+description: "Hannah Bansal: AI safety researcher working on robustness, weak-to-strong monitoring and follow-up questions (SPAR, ALTA 2025 Best Paper)."
 theme: minima
 author: Hannah Bansal
-github_username: hannahbansal
-email: hannah.bansal@rmit.edu.au
-url: "hannahhb.github.io"
+github_username: hannahhb
+email: hannahb160903@gmail.com
+url: "https://hannahhb.github.io"
 baseurl: ""
+lang: en
+
+# Who the site is about, so search engines can link it to these profiles
+social:
+  name: Hannah Bansal
+  links:
+    - https://github.com/hannahhb
+    - https://www.linkedin.com/in/hannahbansal
 
 # Add navigation
 header_pages:
@@ -15,3 +23,4 @@ header_pages:
 plugins:
   - jekyll-feed
   - jekyll-seo-tag
+  - jekyll-sitemap
